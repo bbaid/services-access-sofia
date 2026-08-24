@@ -1,0 +1,16 @@
+# secrets & local config
+config.local.json
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data caches / outputs (regenerated)
+data/processed/
+data/cache/
+outputs/maps/
+outputs/interactive/index.html
+# system
+.DS_Store
+
+# NSI Census-2021 population grid — licence forbids redistribution
+data/input/population_grid_2022.gdb/

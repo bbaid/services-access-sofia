@@ -1,0 +1,7 @@
+# extra geospatial deps (base geo env already has geopandas/shapely/fiona/matplotlib/folium/mapclassify)
+# NOTE: pandana is intentionally NOT used — its PyPI wheel is incompatible with NumPy 2.x.
+# Street-network nearest-service distances use osmnx + networkx.multi_source_dijkstra instead.
+osmnx
+contextily
+esda
+libpysal
